@@ -80,7 +80,7 @@ The system displays the results of all three algorithms:
 | BFS | Finds a route with the fewest roads |
 | DFS | Finds a route through depth-first exploration |
 | A* | Searches using distance cost and heuristic values |
-
+![image alt](https://github.com/Sameera0242/-Firefighting-and-Rescue-Route-Finder-/blob/e9eb3639f8b8269530cfb428b80eed2b9467b2e8/Image1.png)
 The system finally displays the A* route as the selected safe path, together with its total path cost.
 
 ## 💻 How to Run the Project
