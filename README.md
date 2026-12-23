@@ -101,7 +101,7 @@ The system finally displays the A* route as the selected safe path, together wit
    ```
 
 6. Select an option from the main menu.
-
+[image alt](https://github.com/Sameera0242/-Firefighting-and-Rescue-Route-Finder-/blob/87eaea7a79fe89341cc50c771ffbeef379cd3e0a/Image.png)
 ## 🎯 Learning Outcomes
 
 Through this project, I learned:
